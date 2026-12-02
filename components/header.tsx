@@ -3,6 +3,7 @@ import { buttonVariants } from '@/components/ui/button'
 import { LucideKanban } from 'lucide-react'
 import Link from 'next/link'
 import { Button } from "@/components/ui/button"
+import { ThemeSwitcher } from '@/app/components/themes/theme-switcher'
 
 const Header = () => {
   return (
@@ -18,6 +19,7 @@ const Header = () => {
       </div>
 
       <div className="flex items-center gap-2">
+        <ThemeSwitcher />
         <Link href="/tasks">
          <Button variant="default">Tasks</Button>
         </Link>
